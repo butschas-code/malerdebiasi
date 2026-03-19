@@ -62,6 +62,9 @@ export function ProjekteContent() {
       {/* Carousel – Apple-inspired */}
       <section className="px-4 py-10 sm:py-14 md:py-24">
         <div className="container mx-auto max-w-4xl">
+          <p className="text-center text-muted-foreground text-base sm:text-lg md:text-xl max-w-2xl mx-auto mb-10 sm:mb-12 md:mb-16">
+            Hier sehen Sie eine Auswahl unserer realisierten Projekte – von Wohnungen und Gewerberäumen bis zu Fassaden und Sonderaufträgen. Jedes Projekt wird von uns mit derselben Sorgfalt und Qualität umgesetzt.
+          </p>
           <div className="relative group">
             {/* Soft, elevated card */}
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[28px] bg-white shadow-[0_4px_24px_-4px_rgba(0,0,0,0.08),0_8px_48px_-8px_rgba(0,0,0,0.12)] ring-1 ring-black/[0.04]">
@@ -133,11 +136,14 @@ export function ProjekteContent() {
 
       {/* CTA */}
       <div className="border-t border-neutral-200/80 bg-white px-4 py-12 sm:py-16 text-center">
+        <p className="text-muted-foreground text-sm sm:text-base mb-6 sm:mb-8 max-w-xl mx-auto">
+          Haben Sie ein ähnliches Projekt vor oder möchten Sie etwas Besonderes realisieren? Gerne besprechen wir Ihre Ideen und erstellen eine unverbindliche Offerte – kontaktieren Sie uns.
+        </p>
         <Link
           href="/kontakt"
           className="inline-flex items-center rounded-full bg-primary px-8 py-4 text-base font-medium text-primary-foreground shadow-[0_4px_14px_rgba(0,0,0,0.12)] transition-all hover:bg-primary/90 active:scale-[0.98]"
         >
-          Ihr Projekt anfragen
+          Jetzt Kontakt aufnehmen
         </Link>
       </div>
     </div>

@@ -109,15 +109,15 @@ export function DienstleistungenContent() {
               </div>
 
               {/* Service items grid with images */}
-              <div className="mt-12 sm:mt-16 md:mt-20 grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
+              <div className="mt-12 sm:mt-16 md:mt-20 grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10 items-stretch">
                 {service.items.map((item) => (
                   <motion.div
                     key={item.title}
                     variants={fadeUp}
-                    className="group"
+                    className="group h-full"
                   >
-                    <div className="overflow-hidden rounded-xl border bg-card">
-                      <div className="relative aspect-[4/3] overflow-hidden">
+                    <div className="flex h-full flex-col overflow-hidden rounded-xl border bg-card">
+                      <div className="relative aspect-[4/3] shrink-0 overflow-hidden">
                         <Image
                           src={item.image}
                           alt={item.title}

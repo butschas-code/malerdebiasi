@@ -51,7 +51,7 @@ export default function RootLayout({
     <html lang="de" className="scroll-smooth">
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans min-h-screen flex flex-col overflow-x-hidden`}>
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 pt-16">{children}</main>
         <Footer />
       </body>
     </html>

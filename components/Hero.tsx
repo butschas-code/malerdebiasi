@@ -32,7 +32,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: 0.1 }}
-            className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-4 sm:mb-6"
+            className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#01017c] mb-4 sm:mb-6"
           >
             Malerarbeiten mit Präzision und Leidenschaft – seit 1998
           </motion.h1>

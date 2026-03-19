@@ -22,7 +22,7 @@ export function PageHeader({ title, description, imageSrc, imageAlt }: PageHeade
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
         <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-10 lg:p-12">
           <div className="container mx-auto px-4">
-            <h1 className="text-4xl font-bold tracking-tight text-foreground md:text-5xl">
+            <h1 className="text-4xl font-bold tracking-tight text-[#01017c] md:text-5xl">
               {title}
             </h1>
             {description && (

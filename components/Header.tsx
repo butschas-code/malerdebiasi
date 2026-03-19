@@ -17,7 +17,7 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="fixed left-0 right-0 top-0 z-50 w-full border-b border-white/10 bg-white/70 backdrop-blur-md supports-[backdrop-filter]:bg-white/50">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center h-10">
           <Image
@@ -61,7 +61,7 @@ export function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="md:hidden border-t bg-background">
+        <div className="md:hidden border-t border-white/10 bg-white/80 backdrop-blur-md">
           <nav className="container mx-auto flex flex-col px-4 py-4 gap-0">
             {navLinks.map((link) => (
               <Link
